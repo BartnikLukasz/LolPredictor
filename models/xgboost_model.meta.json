@@ -1,6 +1,6 @@
 {
   "model": "xgboost",
-  "created_at": "2026-11-29T16:01:08",
+  "created_at": "2026-11-30T19:56:40",
   "feature_profile": "full",
   "use_raw_champions": false,
   "feature_cols": [
@@ -142,7 +142,7 @@
     "vs_elo": {
       "mean": -0.020351504433435065,
       "lo": -0.04183250935205466,
-      "hi": 0.00014669750327265748
+      "hi": 0.0001466975032726581
     },
     "vs_base_rate": {
       "mean": -0.04089682932732254,
@@ -153,7 +153,7 @@
   "versions": {
     "python": "3.11.18",
     "numpy": "2.4.6",
-    "pandas": "3.1.1",
+    "pandas": "3.1.2",
     "scikit-learn": "1.9.1",
     "xgboost": "3.2.0",
     "lightgbm": "4.7.0",
