@@ -1,6 +1,6 @@
 {
   "model": "lightgbm",
-  "created_at": "2026-12-13T22:34:31",
+  "created_at": "2026-12-15T03:10:22",
   "feature_profile": "full",
   "use_raw_champions": false,
   "feature_cols": [
@@ -142,7 +142,7 @@
     "vs_elo": {
       "mean": -0.012337753856117961,
       "lo": -0.03300435850132667,
-      "hi": 0.006751225420311787
+      "hi": 0.006751225420311789
     },
     "vs_base_rate": {
       "mean": -0.032873658503590156,
