@@ -1,6 +1,6 @@
 {
   "model": "elasticnet",
-  "created_at": "2026-12-19T12:57:36",
+  "created_at": "2026-12-20T13:02:51",
   "feature_profile": "full",
   "use_raw_champions": false,
   "feature_cols": [
